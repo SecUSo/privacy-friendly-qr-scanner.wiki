@@ -19,9 +19,9 @@ Several types of elements can be scanned by the application :
 * •	phone number : 
 1. o	tel:+1-212-555-1212 
 * •	contact information :
-o	MeCard : MECARD:N:Owen,Sean;ADR:76 9th Avenue, 4th Floor, New York, NY 10011;TEL:12125551212;EMAIL:srowen@example.com; 
-o	VCard
-o	BizCard : BIZCARD:N:Sean;X:Owen;T:Software Engineer;C:Google;A:76 9th Avenue, New York, NY 10011;B:+12125551212;E:srowen@google.com;
+1. o	MeCard : MECARD:N:Owen,Sean;ADR:76 9th Avenue, 4th Floor, New York, NY 10011;TEL:12125551212;EMAIL:srowen@example.com; 
+1. o	VCard
+1. o	BizCard : BIZCARD:N:Sean;X:Owen;T:Software Engineer;C:Google;A:76 9th Avenue, New York, NY 10011;B:+12125551212;E:srowen@google.com;
 * •	SMS : sms:[number]:[subject] ; smsto:
 * •	MMS : mms:[number]:[subject] ; mmsto:
 * •	Geographic Information : geo:40.71872,-73.98905,100
