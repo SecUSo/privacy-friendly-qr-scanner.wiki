@@ -9,10 +9,10 @@ The activity responsible for this function is « QrScanner ».
 
 Several types of elements can be scanned by the application :
 * •	url ; compatible with :
-o. 	HTTP://MYSITE.COM/FOO..
-o. 	http://mysite.com/foo..
-o. 	URLTO:google.com/m
-o. 	www.google.com 
+1. o. 	HTTP://MYSITE.COM/FOO..
+1. o. 	http://mysite.com/foo..
+1. o. 	URLTO:google.com/m
+1. o. 	www.google.com 
 * •	Email address : 
 o	sean@example.com ;  
 o	mailto:sean@example.com
