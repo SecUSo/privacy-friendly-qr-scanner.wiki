@@ -17,7 +17,7 @@ Several types of elements can be scanned by the application :
 1. o	sean@example.com ;  
 1. o	mailto:sean@example.com
 * •	phone number : 
-o	tel:+1-212-555-1212 
+1. o	tel:+1-212-555-1212 
 * •	contact information :
 o	MeCard : MECARD:N:Owen,Sean;ADR:76 9th Avenue, 4th Floor, New York, NY 10011;TEL:12125551212;EMAIL:srowen@example.com; 
 o	VCard
