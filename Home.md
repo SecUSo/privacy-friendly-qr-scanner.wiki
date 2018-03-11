@@ -14,8 +14,8 @@ Several types of elements can be scanned by the application :
 1. o. 	URLTO:google.com/m
 1. o. 	www.google.com 
 * •	Email address : 
-o	sean@example.com ;  
-o	mailto:sean@example.com
+1. o	sean@example.com ;  
+1. o	mailto:sean@example.com
 * •	phone number : 
 o	tel:+1-212-555-1212 
 * •	contact information :
