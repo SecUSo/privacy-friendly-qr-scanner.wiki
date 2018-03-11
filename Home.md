@@ -8,7 +8,7 @@ QR code Scanner
 The activity responsible for this function is « QrScanner ».
 
 Several types of elements can be scanned by the application :
-* •	url ; compatible with :
+* •	url : compatible with :
 1. o. 	HTTP://MYSITE.COM/FOO..
 1. o. 	http://mysite.com/foo..
 1. o. 	URLTO:google.com/m
