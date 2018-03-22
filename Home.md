@@ -2,7 +2,7 @@
 
 Description:
 
-This application was created to scan and generate QR code. A QR code is abbreviated from Quick Response Code and consists of black squares arranged in a square grid on a white background, which can be read by an imaging device such as a camera.
+This application was created to scan and generate QR code using zxing library. A QR code is abbreviated from Quick Response Code and consists of black squares arranged in a square grid on a white background, which can be read by an imaging device such as a camera.
 QR code Scanner
 
 The activity responsible for this function is « QrScanner ».
